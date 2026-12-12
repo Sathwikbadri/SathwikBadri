@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Badri Sathwik
 
-<!--
-**Sathwikbadri/SathwikBadri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring SOC Analyst (L1) | B.Tech EEE, 2026 | Karimnagar, India
 
-Here are some ideas to get you started:
+I completed the Cybersecurity with AI training program at Cyvero (Jul–Nov 2026)
+and practise log analysis and incident investigation in training labs.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- **SIEM:** Splunk, SPL
+- **Analysis:** Windows Security logs, DNS logs, phishing emails, IOC extraction
+- **Tools:** Wireshark, Nmap, VirusTotal, urlscan.io, AbuseIPDB, CyberChef
+- **Systems:** Linux, Windows, AWS
+
+## Projects
+[SOC Investigations](https://github.com/YOUR-USERNAME/soc-investigations)
+- Windows RDP brute-force investigation
+- DNS log analysis (team project)
+- Phishing email investigation (team project)
+
+## Contact
+- [LinkedIn](https://linkedin.com/in/sathwikbadri)
+- [TryHackMe](https://tryhackme.com/p/sathwikbadri2004)
+- sathwikbadri2004@gmail.com
